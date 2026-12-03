@@ -1,0 +1,49 @@
+{
+  "gri": {
+    "forma": [
+      133,
+      191
+    ],
+    "calitate": 65,
+    "mse": 22.780183442900444,
+    "octeti_jpeg": 2734,
+    "octeti_pixeli": 25403,
+    "raport_pixeli_jpeg": 9.29151426481346
+  },
+  "color": {
+    "forma": [
+      133,
+      191,
+      3
+    ],
+    "calitate": 65,
+    "mse": 39.31257463029301,
+    "octeti_jpeg": 4842,
+    "octeti_pixeli": 76209,
+    "raport_pixeli_jpeg": 15.73915737298637
+  },
+  "prag": {
+    "forma": [
+      133,
+      191,
+      3
+    ],
+    "calitate": 80,
+    "mse": 24.031019958272644,
+    "octeti_jpeg": 6792,
+    "octeti_pixeli": 76209,
+    "raport_pixeli_jpeg": 11.220406360424029,
+    "prag_mse": 25.0
+  },
+  "video": {
+    "cadre": 24,
+    "fps": 12.0,
+    "latime": 161,
+    "inaltime": 113,
+    "calitate": 60,
+    "mse_mediu": 52.51182994680494,
+    "octeti_cadre_jpeg": 88559,
+    "octeti_avi": 94910,
+    "octeti_sursa": 425856
+  }
+}
